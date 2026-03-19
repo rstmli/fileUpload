@@ -1,4 +1,5 @@
 package az.userphoto.dao.entity;
+
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
@@ -16,8 +17,12 @@ public class UserEntity {
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   Long id;
-  String name,surname,pP;
+  String name, surname, pP;
   Integer age;
   @OneToMany(mappedBy = "user")
   List<GalleryEntity> gallery;
 }
+
+/*
+
+ */
